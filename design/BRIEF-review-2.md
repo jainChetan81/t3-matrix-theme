@@ -2,7 +2,7 @@
 
 You review; you do NOT edit repo files, commit, publish themes, or touch the user's live T3 (`~/.t3/userdata`, `t3code.service`), the Chrome on :9222, or :20128. Do not spawn subagents. Write your report to `design/REVIEW-2.md` (the only file you create, plus optional `design/verify/review-*.png`).
 
-Review HEAD of `~/Codebase/t3-matrix-theme`: `src/theme.css`, `src/colors.json`, `src/*.svg`, `build.py`, `README.md`; build output via `python3 -I build.py` in a temp copy (don't rewrite the tree's matrix.json).
+Review HEAD of `~/Code/t3-matrix-theme`: `src/theme.css`, `src/colors.json`, `src/*.svg`, `build.py`, `README.md`; build output via `python3 -I build.py` in a temp copy (don't rewrite the tree's matrix.json).
 
 The theme: one JSON (colour roles + ≤ 20,000 chars CSS, data: SVGs only) for T3 Code v0.1.10. Client bundle: `~/.t3/runtime/versions/0.1.10-nightly.20261114.4695/client/assets/*.js`. Verify every hook the CSS relies on exists and means what the CSS assumes (`[data-streaming]`, `[aria-label="Stop generation"]`, `.chat-banner-lane [data-variant="error"]`, `alert-dialog-*` slots, `[data-chat-composer-surface]` and whether T3 uses its pseudos, `data-sidebar-row`, `", Working,"`, `--chat-composer-outline`, `--chat-content-max-width`, `[data-chat-width]`, LegendList virtualisation). Check T3's theme CSS sanitizer/loader in the bundle: does it accept CSS nesting (`&`); would any declaration be dropped? Is relying on nesting safe for T3 desktop (find the Electron/Chromium version it ships if discoverable)?
 

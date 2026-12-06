@@ -1,6 +1,6 @@
 # Brief: fix the open issues of the Matrix theme (round 6)
 
-You implement and verify, yourself (no subagents). Work in `~/Codebase/t3-matrix-theme`. Do not commit/push. Do not touch the user's live T3 (`~/.t3/userdata`, `t3code.service`), the Chrome on :9222, the MacBook, or anything on :20128. Kill only PIDs you start; no blanket kills. No outbound messages, no logins.
+You implement and verify, yourself (no subagents). Work in `~/Code/t3-matrix-theme`. Do not commit/push. Do not touch the user's live T3 (`~/.t3/userdata`, `t3code.service`), the Chrome on :9222, the MacBook, or anything on :20128. Kill only PIDs you start; no blanket kills. No outbound messages, no logins.
 
 ## Context
 Read `README.md`, `design/BRIEF-watcher.md`, `design/BRIEF-possessed.md` (perf rules, real DOM facts), `design/REVIEW-2.md`, `design/verify/real/dom-notes.md`, `design/verify/real/shoot.py`. Theme source: `src/theme.css`, `src/colors.json`, `src/*.svg`; build with `python3 -I build.py` (CSS ≤ 20,000 chars, now 18,653; file ≤ 32 KB).

@@ -1,6 +1,6 @@
 # Brief: bring back Claude Design's "Possessed" look (round 3 of the build)
 
-You implement. Work only in `~/Codebase/t3-matrix-theme` (`src/theme.css`, `src/colors.json`, `src/*.svg`, `build.py` if needed, `README.md` later). Do not commit/push. Do not touch the user's live T3 (`~/.t3/userdata`, `t3code.service`), the Chrome on :9222, or anything on :20128. Kill only PIDs you started. No subagents.
+You implement. Work only in `~/Code/t3-matrix-theme` (`src/theme.css`, `src/colors.json`, `src/*.svg`, `build.py` if needed, `README.md` later). Do not commit/push. Do not touch the user's live T3 (`~/.t3/userdata`, `t3code.service`), the Chrome on :9222, or anything on :20128. Kill only PIDs you started. No subagents.
 
 ## Why
 The user: "Claude Design came up with a better UI than what was built; more could have been done." The current `src/theme.css` is a safe, quiet build (margin-only rain, plain dark panels). The user wants the **Possessed** direction back much more faithfully, while staying calm enough to read all day and cheap to render.

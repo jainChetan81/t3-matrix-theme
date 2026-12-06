@@ -1,6 +1,6 @@
 # Brief: apply review fixes to the Matrix theme
 
-Work in `~/Codebase/t3-matrix-theme`. Do not commit/push, do not publish or select themes in T3, do not touch Chrome on port 9222, never stop anything on port 20128, do not spawn subagents. You may run your own headless Chrome (kill only your PID).
+Work in `~/Code/t3-matrix-theme`. Do not commit/push, do not publish or select themes in T3, do not touch Chrome on port 9222, never stop anything on port 20128, do not spawn subagents. You may run your own headless Chrome (kill only your PID).
 
 Context: `design/BRIEF-implement.md` (original requirements), `design/REVIEW-1.md` (independent review with 19 findings, verified against the installed T3 bundle). Apply ALL findings 1–19 as the review proposes, with these decisions:
 - #1: remove the composer busy sheen entirely (no reliable working hook on the composer).

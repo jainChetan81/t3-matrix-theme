@@ -1,6 +1,6 @@
 # Brief: independent review of the Matrix theme (read-only)
 
-Review `~/Codebase/t3-matrix-theme` (a T3 Code theme). Read-only: do not edit any file, do not commit, do not publish or select themes in T3, do not touch Chrome on port 9222, never stop anything on port 20128. You may run `python3 -I build.py` into a temp copy and your own headless Chrome (kill only your own PID).
+Review `~/Code/t3-matrix-theme` (a T3 Code theme). Read-only: do not edit any file, do not commit, do not publish or select themes in T3, do not touch Chrome on port 9222, never stop anything on port 20128. You may run `python3 -I build.py` into a temp copy and your own headless Chrome (kill only your own PID).
 
 Read: `README.md`, `build.py`, `src/theme.css`, `src/colors.json`, `src/rain.svg`, `src/prompt.svg`, `matrix.json`, `design/BRIEF-implement.md` (requirements and verified DOM facts), screenshots in `design/verify/`.
 

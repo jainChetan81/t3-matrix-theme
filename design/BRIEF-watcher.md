@@ -1,6 +1,6 @@
 # Brief: add the Watcher + round-4 Matrix touches to the theme (round 5 of the build)
 
-You implement, end to end, yourself (no subagents). Work in `~/Codebase/t3-matrix-theme`. Do not commit/push. Do not touch the user's live T3 (`~/.t3/userdata`, `t3code.service`), the Chrome on :9222, or :20128. Kill only PIDs you started.
+You implement, end to end, yourself (no subagents). Work in `~/Code/t3-matrix-theme`. Do not commit/push. Do not touch the user's live T3 (`~/.t3/userdata`, `t3code.service`), the Chrome on :9222, or :20128. Kill only PIDs you started.
 
 ## Inputs
 - Current theme: `src/theme.css` (Possessed build, committed as `fecce26`), `README.md`, `design/BRIEF-possessed.md` (perf rules, real DOM facts, harness), `design/verify/real/dom-notes.md`, `design/verify/real/shoot.py` (harness: throwaway T3 **0.1.10** on :3999, headless Chrome :9388, both running; never use the `t3` on PATH, it is v0.1.2).
